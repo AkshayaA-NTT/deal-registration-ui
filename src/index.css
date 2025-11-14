@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Corporate Enterprise UI ---- */
+
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-md p-8 border border-gray-200;
+}
+
+.btn {
+  @apply px-4 py-2.5 rounded-lg font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary text-white hover:bg-blue-700 active:bg-blue-800 shadow-sm;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-800 hover:bg-gray-300 active:bg-gray-400;
+}
+
+.input {
+  @apply w-full border border-gray-300 rounded-lg px-3.5 py-2.5 
+  focus:ring-2 focus:ring-primary focus:border-primary 
+  transition-all duration-150;
+}
+
+.section-title {
+  @apply text-2xl font-semibold text-secondary mb-4;
+}
